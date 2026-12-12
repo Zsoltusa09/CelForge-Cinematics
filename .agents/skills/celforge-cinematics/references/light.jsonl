@@ -1,0 +1,3 @@
+{"cinema":true,"create":{"version":3,"w":256,"h":256,"frames":48,"fps":24,"ambient":[0.14,0.2,0.4],"surfaces":[[-0.65,-0.2,0.6,0.09,0],[0.65,0,0.6,0.09,0]],"layers":[{"name":"plane study","z":0.8,"paint":[["rect","191f37",[0,0,256,256]],["poly","bc735a",[72,82,130,38,130,215,68,155],1],["poly","bc735a",[130,38,193,78,185,158,130,215],2]]}],"lights":[{"kind":"point","keys":[[0,12,70],[47,239,80]],"height":48,"radius":207,"rgb":[3,1.3,0.5]}]}}
+{"cinema":true,"tool":"view","frame":10,"path":"portrait-light.png"}
+{"cinema":true,"save":"light.cine"}

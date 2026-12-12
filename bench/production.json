@@ -1,0 +1,43 @@
+{
+  "baseline": "CelForge d847570",
+  "model": "same pinned model and high effort for each pair",
+  "seeds": [
+    117,
+    271,
+    503
+  ],
+  "seconds": 1800,
+  "turns": 80,
+  "tokens": 100000,
+  "deliver": "Editable .cel or .cine plus lossless PNG and APNG per shot. CelForge artwork only. Review at native scale and in motion.",
+  "score": {
+    "anatomy_identity": 20,
+    "lighting": 20,
+    "detail": 15,
+    "motion_physics": 15,
+    "materials": 10,
+    "composition": 10,
+    "atmosphere": 5,
+    "continuity": 5
+  },
+  "pass": "90 percent of applicable points, no critical errors and all requested files decode. Two independent blind ratings, third breaks pass disagreement.",
+  "briefs": [
+    "192px realistic three quarter portrait with side light and a recognizable asymmetric clasp",
+    "Animate speech with a blink and an eyebrow reaction over 2 seconds",
+    "Long hair in a gust, calm start and end, roots attached",
+    "Bearded character turning from front to profile, beard follows jaw",
+    "Full body natural walk into run over scrolling ground with planted soles",
+    "Gather, jump, compress and recover without a sliding foot",
+    "Two people exchange one flower, fingers overlap at the shared grip",
+    "A flickering candle lights a face, sleeve and wall",
+    "Rainy neon street with puddles, moving reflections and depth",
+    "Forest with wind moving through foliage, grass and falling leaves",
+    "Fireworks with ascending sparks, burst, smoke, fading light",
+    "Cinematic upward pan following a glance from an actor to a moon",
+    "Ten distinct characters in one scene with independent reactions",
+    "500 individually placed plants and rocks with varied silhouettes",
+    "30 seconds of linked shots following one travelling musician through dawn and dusk"
+  ],
+  "revised": "CelForge d847570 plus detailed skill snapshot",
+  "candidate": "CelForge Cinematics 0.3.0"
+}

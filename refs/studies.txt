@@ -1,0 +1,35 @@
+436105|ensemble gathering wide side cloth|Red and ochre figures form a low triangle beneath a mostly empty dark wall. Connect heads with eye lines. Avoid a row of equally bright faces.
+436123|interior gathering wide window glass|Tall dark uprights interrupt the bright rear windows. Group table highlights into a second lower rhythm. Avoid outlining every pane in white.
+436532|face gaze three-quarter daylight beard|Yellow hat strokes turn across the crown while the beard radiates from the mouth. Change cluster direction at the cheek. Avoid a single uniform hair texture.
+436533|boots rest overhead diffuse leather|The two openings read as the deepest darks. Use angular broken lines for the uppers and wider planes on the floor. Avoid uniform bright laces.
+436535|landscape wind wide daylight foliage|A tall dark cypress cuts into pale curling clouds. Keep branch masses connected before introducing sky holes. Avoid disconnected noise.
+436947|figure sitting side daylight water|The pale seated figure separates from turquoise water. Carry the shoulder tilt through the elbow to the oar. Avoid losing the forearm against the hull.
+436970|figure standing full soft cloth|A dark upper body narrows into the waist and fans into long blue skirt folds. Vary their width as they reach the floor. Avoid parallel stripes.
+436971|landscape storm wide overcast atmosphere|A luminous break above the herd separates it from the dark tree line. Lift the horizon value locally. Avoid washing out the whole foreground.
+436974|landscape weather wide diffuse atmosphere|The brightest cloud spans a low road with tiny figures. Compress distant silhouettes into a narrow value band. Avoid sharp distant outlines.
+436985|face gaze three-quarter side velvet|The wide dark hat frames a warm cheek beneath a narrow brim. Save the darkest shape for the head silhouette. Avoid a bright border along every edge.
+436986|face gaze front soft linen|White fabric encloses a much darker face. Alternate warm and cool folds around the jaw. Avoid flattening the veil into a white triangle.
+436992|face reflection side candle skin|The forehead, nose and sleeve catch separate planes of light beside the darker reflection. Lower reflected contrast. Avoid duplicating the face at full brightness.
+436995|ensemble conversation wide interior cloth|A standing black silhouette divides the pale arch from the seated group. Balance the cluster with floor space. Avoid tangencies between hats and the arch.
+437000|face gaze profile side hair|The pale forehead and nose have a clear stepped silhouette against deep grey. Trace brow, bridge and lip separately. Avoid smoothing the entire profile into one curve.
+437394|beard touch medium low-key metal|A chain loops through dark fabric toward the pale bust. Use interrupted glints along its arc. Avoid a continuous bright rope.
+437397|face gaze three-quarter low-key skin|A dark cap merges into the background above a selectively lit forehead. Keep the shadow eye legible through one small plane. Avoid symmetrical highlights.
+437398|figure gesture medium side fabric|The wide cream sleeves frame a darker bodice. Group the brightest ridges near the elbow. Avoid a line for every wrinkle.
+437399|face gaze front low-key skin|The face floats above a dark red torso. Separate the cheek from the background by one controlled value step. Avoid bright outlines around the shoulders.
+437424|hands sitting medium window cloth|Pale hands meet above a book while the dark coat unifies both arms. Design the overlap of thumbs and paper. Avoid equally bright cuffs.
+437426|landscape distance wide daylight water|A cool horizontal strip of sea separates shore from sky. Keep inland textures warmer and sharper. Avoid identical brush density at every depth.
+437427|harbor haze wide diffuse atmosphere|Distant forms nearly dissolve into the bright harbor. Tint shadows toward the air color and retain only a few dark boats. Avoid black horizon lines.
+437430|figure sitting three-quarter daylight cloth|The blue hat and dress frame a pale profile beside the water. Give the brim a broad shadow. Avoid leaving the face and water at equal contrast.
+437435|figure reading medium window paper|The tilted white score interrupts the darker upright body. Align the wrist with the paper edge. Avoid a floating rectangular prop.
+437436|landscape walking wide diffuse foliage|The path narrows into cool green shade around small walkers. Cluster leaf highlights at openings. Avoid evenly sprinkled greens.
+437438|hair turning profile soft hair|A dark bun and loose front locks frame the lit temple. Shape the main mass before placing stray strands. Avoid evenly spaced flyaways.
+437443|ensemble posing wide side fabric|Standing figures flank a brighter seated group. Vary head heights and separate hands from sleeves. Avoid an evenly spaced lineup.
+437444|figure reaching full side satin|The white gown falls from a narrow waist into diagonals. Reserve hard streaks for satin facing the light. Avoid rendering skin equally glossy.
+437449|ensemble standing wide sunset atmosphere|A red coat stands against a band of receding light. Frame the accent with cooler dark figures. Avoid brightening every costume.
+437454|face gaze three-quarter side fabric|The tall headdress forms a diagonal counterpoint to the nose. Keep its shadow over the temple. Avoid making the trim brighter than the eyes.
+437460|architecture distance wide daylight stone|Sunlit wall planes face a darker canal. Break vertical reflections into horizontal steps below the waterline. Avoid a perfect mirrored building.
+437467|landscape movement wide haze atmosphere|The isolated tower fades toward the sky behind darker passing animals. Keep ground contacts crisp. Avoid giving the tower foreground contrast.
+437474|architecture crossing wide daylight stone|The masonry bridge darkens under its arches while the water stays light. Step contact occlusion around the piers. Avoid identical tones above and below the arch.
+437479|architecture sunset wide backlight stone|A dark vaulted opening surrounds the small amber sky. Build a single framing mass then chip light into the inner edge. Avoid tracing all masonry joints.
+437496|ensemble action wide dusk cloth|Red and blue silhouettes overlap under a darkening sky. Reserve the strongest warm accent for the action. Avoid isolated pools of equal saturation.
+437499|face gaze three-quarter side linen|A white collar creates a sharp narrow wedge beneath the jaw. Soften the hair edge against the background. Avoid a uniform contour weight.
