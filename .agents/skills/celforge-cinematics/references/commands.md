@@ -7,3 +7,8 @@ Set cinema true on each shot request. Frame indices start at zero. Open an exist
 Request {"tool":"view","cinema":true,"frame":120,"pass":"light","rect":[240,220,250,180],"path":"light.png"}. Other passes are beauty, albedo, depth, normal and physics. A CLI path needs a real viewer. MCP returns a PNG block. Export with {"tool":"export","cinema":true,"path":"take.apng","sequence":true} to a fresh destination.
 
 For study lookup use {"tool":"inspect","refs":{"tag":"hair"}} then {"tool":"view","ref":"met-437438"}. Set CELFORGE_REFS to this skill's references/refs directory when using a standalone installation. See CINEMA.md for fields and limits.
+
+For a person use the mesh field described in CINEMA.md. Inspect returns mesh names and counts. Use pass mesh for the actual triangle overlay.
+
+
+For locomotion, send `{"tool":"inspect","help":"biped"}` outside a shot. See [gait.md](gait.md) for connected mesh binding, contact checks and the runnable rehearsal. The existing preset command only moves anchors.

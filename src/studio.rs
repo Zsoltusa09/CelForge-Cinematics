@@ -4,6 +4,8 @@ use super::*;
 #[derive(Clone, Default, PartialEq, Serialize, Deserialize)]
 #[serde(default)]
 pub struct Studio {
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub biped: Option<motion::Rig>,
     pub clips: Map<String, Vec<Value>>,
     pub notes: Map<String, String>,
     pub anchors: Map<String, Map<String, [i32; 2]>>,
@@ -30,6 +32,7 @@ impl Studio {
 }
 #[derive(Debug)]
 pub enum Command {
+    Biped(Value),
     Clip(String, Vec<Value>),
     Use(String),
     At(String, String),
@@ -68,6 +71,9 @@ impl Command {
         let id = ident;
         let c = |v: &Value| s.color(v);
         let op = match (k, a) {
+            ("biped", [action, opts]) if opts.is_object() => Biped(json!([id(action)?, opts])),
+            ("joint", [name, x, y]) => Biped(json!([id(name)?, n(x)?, n(y)?])),
+            ("bake_motion", []) => Biped(Value::Null),
             ("clip", [k, ops]) => {
                 let list = ops
                     .as_array()
@@ -327,6 +333,7 @@ impl State {
         mask: &mut Vec<String>,
     ) -> Result<()> {
         match cmd {
+            Biped(v) => self.motion_edit(f, v)?,
             Reset(kind) => match kind.as_str() {
                 "weather" => {
                     self.studio.wind = 0;
@@ -921,6 +928,7 @@ impl Command {
     pub(super) fn cost(&self, s: &State) -> usize {
         let n = s.frames.len();
         match self {
+            Biped(_) => 1000000,
             Chain(_, v, _) => {
                 n * v[0] as usize * (v[1] as usize + 1)
                     + s.frames.iter().map(|f| f.ms as usize).sum::<usize>() / 8
@@ -942,6 +950,9 @@ impl Command {
 impl State {
     pub(super) fn validate_studio(&self) -> Result<()> {
         let s = &self.studio;
+        if let Some(r) = &s.biped {
+            r.check()?;
+        }
         let bounded = |p: &[i32]| p.iter().all(|n| n.unsigned_abs() <= 8192);
         if s.clips.len() > 64
             || s.clips.iter().any(|(k, list)| {

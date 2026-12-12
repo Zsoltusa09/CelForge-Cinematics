@@ -10,6 +10,7 @@ use std::{
 pub mod import;
 pub mod output;
 pub mod studio;
+pub mod motion;
 pub mod cinema;
 pub type Result<T> = std::result::Result<T, String>;
 pub fn err<T>(s: &str) -> Result<T> {

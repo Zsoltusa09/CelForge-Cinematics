@@ -1,0 +1,24 @@
+99|lift|front|One hand touches the chin while the other brings the book up from below the frame.
+107|lift|front|The left and right hands settle on opposite page edges before the book hides the mouth.
+148|incline|front|The hat dips as the upper body inclines. The hands stay close to the jacket.
+180|handle|front|The shaft stays upright as the free elbow leaves the ribs and the arm drops.
+189|turn|back|The near shoulder rolls toward the counter as a heel lifts below the long jacket.
+201|bend|front|The hat stays low as the worker folds over the pile. The knees soften under the reach.
+218|rise|side|One worker rises at the left of the pile as the other remains folded over it.
+238|reach|side|The elbow draws back along the jacket as the hand moves up to the lapel.
+245|reach|front|The hand crosses the light shirt front before dropping toward the pile.
+258|bend|side|The man lowers through his knees to reach the near edge of the pile.
+269|turn|front|One figure folds forward while the standing figure keeps a hand on the shoulder.
+280|hold|side|The wrists lift together below the brim. The observer remains nearly vertical.
+320|exchange|side|The pale cloth remains suspended between hands while the nearer person straightens.
+343|brace|front|One elbow stays wide as the broom stands beside the figure. The other hand moves toward the hips.
+363|bend|front|The hat moves ahead of the chest as the knees bend near the end of the sequence.
+383|walk|front|The leading foot lands ahead of the coat as the figure enters from screen right.
+452|reach|front|The arms shift outward inside the coat as the shoulders rise.
+482|settle|front|The seated figures keep their hands low. A small inward shoulder shift closes the gap.
+852|walk|side|The taller walker strides past the shorter figure, whose elbows swing on a different beat.
+961|turn|front|The arm opens to screen right and the jacket spreads as he steps back.
+1015|brace|side|The near arm drops away from the torso as the far hand reaches toward the machine.
+1018|settle|front|The near elbow drops from chest level while the far hand supports the body against the projector.
+1021|rest|front|The elbow finds support before the cheek settles into the hand.
+1108|reach|side|The elbow opens first, then the wrist clears the shoulder and the arm extends overhead.

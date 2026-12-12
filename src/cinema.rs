@@ -2,6 +2,9 @@
 use crate::{err, Result};
 use serde::{Deserialize, Serialize};
 use std::{collections::HashMap, fs, path::Path, sync::Arc};
+#[path = "mesh.rs"]
+mod mesh;
+pub use mesh::Mesh;
 type Track = Vec<[f32; 3]>;
 fn sample(keys: &Track, t: f32) -> [f32; 2] {
     let mut prev = *keys.first().unwrap_or(&[0.; 3]);
@@ -22,6 +25,8 @@ pub struct Layer {
     pub keys: Track,
     pub range: Option<[u32; 2]>,
     pub paint: Vec<Stroke>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub mesh: Option<Mesh>,
 }
 #[derive(Clone, Deserialize, Serialize)]
 pub struct Stroke(
@@ -68,6 +73,8 @@ pub struct Chain {
 #[derive(Clone, Deserialize, Serialize, Default)]
 #[serde(default, deny_unknown_fields)]
 pub struct Shot {
+    #[serde(skip_serializing_if = "Vec::is_empty")]
+    pub inserts: Vec<Insert>,
     pub version: u32,
     pub rev: u64,
     pub w: usize,
@@ -87,6 +94,13 @@ pub struct Shot {
     // normal x,y, roughness, specular, emission
     pub surfaces: Vec<[f32; 5]>,
     pub palette: Vec<String>,
+}
+#[derive(Clone, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct Insert {
+    pub start: u32,
+    pub name: String,
+    pub shot: Shot,
 }
 fn hex(s: &str) -> Result<[u8; 4]> {
     if !matches!(s.len(), 6 | 8) || !s.is_ascii() {
@@ -158,6 +172,24 @@ impl Shot {
         if self.w * self.h * 32 > limit * 1024 * 1024 {
             return err("frame workspace exceeds CELFORGE_MEMORY_MIB");
         }
+        let mut end = 0;
+        for cut in &self.inserts {
+            let part = &cut.shot;
+            if !part.inserts.is_empty()
+                || cut.name.is_empty()
+                || cut.start < end
+                || cut.start > self.frames
+                || part.frames > self.frames - cut.start
+                || part.fps != self.fps
+            {
+                return err("invalid, nested or overlapping insert");
+            }
+            part.validate()?;
+            if self.w % part.w != 0 || self.h % part.h != 0 || self.w / part.w != self.h / part.h {
+                return err("insert must scale by a uniform positive integer");
+            }
+            end = cut.start + part.frames;
+        }
         let track = |v: &Track| {
             v.len() <= 14400
                 && v.windows(2).all(|p| p[1][0] > p[0][0])
@@ -216,7 +248,8 @@ impl Shot {
                 return err("invalid chain");
             }
         }
-        let mut budget = 0u64;
+        // Count simultaneous drawings, including both endpoints of an exposure.
+        let mut cost = vec![0i64; self.frames as usize + 1];
         let mut names = std::collections::HashSet::new();
         for l in &self.layers {
             if !names.insert(&l.name)
@@ -227,28 +260,55 @@ impl Shot {
             {
                 return err("bad layer, duplicate name or invalid keys");
             }
-            for Stroke(k, c, p, m) in &l.paint {
-                self.color(c)?;
-                if *m > self.surfaces.len()
-                    || p.iter().any(|v| v.unsigned_abs() > 8192)
-                    || !match k.as_str() {
-                        "rect" | "oval" => p.len() == 4 && p[2] > 0 && p[3] > 0,
-                        "line" => p.len() == 4,
-                        "poly" => p.len() >= 6 && p.len() <= 512 && p.len() % 2 == 0,
-                        _ => false,
-                    }
-                {
-                    return Err(format!("bad stroke in {}", l.name));
+            let mut budget = 0u64;
+            if let Some(mesh) = &l.mesh {
+                if !l.keys.is_empty() || l.range.is_some() {
+                    return err("mesh owns its full animation track");
                 }
-                budget += match k.as_str() {
-                    "rect" | "oval" => (p[2] * p[3]) as u64,
-                    "line" => 8192,
-                    _ => p.len() as u64 * 16384,
-                };
+                budget += mesh.validate(self.frames)?;
             }
+            let paint_cost = |ops: &[Stroke]| -> Result<u64> {
+                let mut budget = 0;
+                for Stroke(k, c, p, m) in ops {
+                    self.color(c)?;
+                    if *m > self.surfaces.len()
+                        || p.iter().any(|v| v.unsigned_abs() > 8192)
+                        || !match k.as_str() {
+                            "rect" | "oval" => p.len() == 4 && p[2] > 0 && p[3] > 0,
+                            "line" => p.len() == 4,
+                            "poly" => p.len() >= 6 && p.len() <= 512 && p.len() % 2 == 0,
+                            _ => false,
+                        }
+                    {
+                        return Err(format!("bad stroke in {}", l.name));
+                    }
+                    budget += match k.as_str() {
+                        "rect" | "oval" => (p[2] * p[3]) as u64,
+                        "line" => 8192,
+                        _ => p.len() as u64 * 16384,
+                    };
+                }
+                Ok(budget)
+            };
+            budget += paint_cost(&l.paint)?;
+            if let Some(mesh) = &l.mesh {
+                budget += paint_cost(&mesh.eyelids)?;
+                let mut peak = 0;
+                for marks in &mesh.accents {
+                    peak = peak.max(paint_cost(marks)?);
+                }
+                budget += peak;
+            }
+            let [start, end] = l.range.unwrap_or([0, self.frames - 1]);
+            cost[start as usize] += budget as i64;
+            cost[end as usize + 1] -= budget as i64;
         }
-        if budget > 1_500_000_000 {
-            return err("paint budget exceeded");
+        let mut active = 0;
+        for delta in cost {
+            active += delta;
+            if active > 1_500_000_000 {
+                return err("paint budget exceeded");
+            }
         }
         Ok(())
     }
@@ -476,10 +536,30 @@ impl Shot {
         if f >= self.frames
             || !matches!(
                 pass,
-                "beauty" | "depth" | "normal" | "albedo" | "light" | "physics"
+                "beauty" | "depth" | "normal" | "albedo" | "light" | "physics" | "mesh"
             )
         {
             return err("unknown pass or frame");
+        }
+        if let Some(cut) = self
+            .inserts
+            .iter()
+            .find(|c| f >= c.start && f - c.start < c.shot.frames)
+        {
+            let part = &cut.shot;
+            let source = part.render_next(f - cut.start, pass, &mut Simulation::default())?;
+            let scale = self.w / part.w;
+            if scale == 1 {
+                return Ok(source);
+            }
+            let mut out = vec![0; 4 * self.w * self.h];
+            for (y, row) in out.chunks_exact_mut(4 * self.w).enumerate() {
+                for (x, pixel) in row.chunks_exact_mut(4).enumerate() {
+                    let index = 4 * ((y / scale) * part.w + x / scale);
+                    pixel.copy_from_slice(&source[index..index + 4]);
+                }
+            }
+            return Ok(out);
         }
         let mut canvas = Canvas {
             tiles: HashMap::new(),
@@ -490,6 +570,10 @@ impl Shot {
         let [cx, cy] = sample(&self.camera, t);
         for l in &self.layers {
             if l.range.is_some_and(|[a, b]| f < a || f > b) {
+                continue;
+            }
+            if let Some(mesh) = &l.mesh {
+                mesh.draw(self, l, f, [cx, cy], &mut canvas, pass == "mesh")?;
                 continue;
             }
             let [x, y] = sample(&l.keys, t);
@@ -649,7 +733,7 @@ impl Shot {
                     ]);
                     continue;
                 }
-                "albedo" => {
+                "albedo" | "mesh" => {
                     o.copy_from_slice(&p.c);
                     continue;
                 }
@@ -733,7 +817,7 @@ impl Shot {
                     if d >= self.water {
                         break;
                     }
-                    let n = hash(y as u32 + f / 3);
+                    let n = hash(y as u32 + f * 8 / self.fps);
                     let shift = (n % 9) as i32 - 4;
                     for x in 0..w {
                         let src = ((self.water - 1 - d) * w
@@ -755,8 +839,9 @@ impl Shot {
             for k in 0..self.rain {
                 let n = hash(k);
                 let speed = 9 + k % 13;
-                let x = (n % w as u32 + w as u32 - (f * (1 + k % 3)) % w as u32) % w as u32;
-                let y = (hash(n) % h as u32 + f * speed) % h as u32;
+                let x = (n % w as u32 + w as u32 - (f * 24 * (1 + k % 3) / self.fps) % w as u32)
+                    % w as u32;
+                let y = (hash(n) % h as u32 + f * 24 * speed / self.fps) % h as u32;
                 for b in 0..speed / 3 {
                     let i = ((y + b) % h as u32) as usize * w + (x + b / 4) as usize % w;
                     for j in 0..3 {
@@ -906,7 +991,12 @@ impl Session {
             None => {
                 let mut wire = serde_json::to_value(s).map_err(|e| e.to_string())?;
                 for (k, v) in q["patch"].as_object().ok_or("expected patch")? {
-                    if k == "layer" {
+                    if k=="gait" {
+                        if q["patch"].as_object().unwrap().len()!=1{return err("bind the rest mesh in a separate edit")}
+                        let mut shot=s.clone();
+                        crate::motion::track(&mut shot,v)?;
+                        wire=serde_json::to_value(shot).map_err(|e|e.to_string())?;
+                    }else if k == "layer" {
                         let name = v["name"].as_str().ok_or("layer name")?;
                         let layers = wire["layers"].as_array_mut().unwrap();
                         if let Some(item) = layers.iter_mut().find(|l| l["name"] == name) {

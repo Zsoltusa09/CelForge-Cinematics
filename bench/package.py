@@ -8,7 +8,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = Path('.agents/skills/celforge-cinematics')
-DOCS = ['LICENSE','CONTRACT.md','README.md','RESULTS.md','CINEMA.md','THIRD_PARTY.txt']
+DOCS = ['LICENSE','CONTRACT.md','README.md','RESULTS.md','CINEMA.md','MOTION.md','THIRD_PARTY.txt']
 
 def files(folder,extensions):
     return [p.relative_to(ROOT) for p in sorted((ROOT/folder).rglob('*'))
@@ -40,9 +40,9 @@ if __name__=='__main__':
     args=parser.parse_args()
     out=args.out.resolve()
     out.mkdir(exist_ok=True,parents=True)
-    skill=files(SKILL,{'.md','.jsonl','.png'})
+    skill=files(SKILL,{'.md','.json','.jsonl','.png','.py'})
     refs=files('refs',{'.txt','.png','.md','.json','.py'})
-    examples=files('examples',{'.cine','.cel','.apng','.png','.json','.py','.rs'})
+    examples=files('examples',{'.cine','.cinez','.cel','.apng','.png','.json','.py','.rs'})
     shared=skill+refs+[Path(p) for p in DOCS]
     studio=out/'Cinematics-Studio-linux-x86_64.tar.gz'
     head=out/'Cinematics-Headless-linux-x86_64.tar.gz'

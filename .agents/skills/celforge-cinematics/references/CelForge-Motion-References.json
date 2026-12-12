@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "usage": "Video links and study cues only. Cues derived from publisher descriptions and chapters. No media embedded. Checks are original exercises.",
+  "videos": [
+    {
+      "tag": "walk",
+      "creator": "AdamCYounis",
+      "title": "8 Directional Walk, Part 1",
+      "url": "https://www.youtube.com/watch?v=aios4kDJZsc",
+      "cues": [
+        {
+          "seconds": 500,
+          "focus": "Block a side silhouette"
+        },
+        {
+          "seconds": 1057,
+          "focus": "Compare walk and run"
+        },
+        {
+          "seconds": 1295,
+          "focus": "Near leg"
+        },
+        {
+          "seconds": 1882,
+          "focus": "Far leg"
+        },
+        {
+          "seconds": 2075,
+          "focus": "Near arm"
+        },
+        {
+          "seconds": 2515,
+          "focus": "Far arm"
+        }
+      ],
+      "check": "Can you identify the supporting leg in each passing pose?"
+    },
+    {
+      "tag": "walk",
+      "creator": "Alan Becker",
+      "title": "Animating Walk Cycles",
+      "url": "https://www.youtube.com/watch?v=2y6aVz0Acx0",
+      "cues": [],
+      "check": "Trace the hips and the stance foot separately."
+    },
+    {
+      "tag": "run",
+      "creator": "AdamCYounis",
+      "title": "Run Animation Tutorial, Part 1",
+      "url": "https://www.youtube.com/watch?v=LPBvrdJ_1a8",
+      "cues": [],
+      "check": "Judge forward intent from the torso and limb shapes before shading."
+    },
+    {
+      "tag": "run",
+      "creator": "Alan Becker",
+      "title": "Animating Run Cycles",
+      "url": "https://www.youtube.com/watch?v=jggdbxTJPG4",
+      "cues": [],
+      "check": "Locate push-off, flight, contact and compression. Compare against the walk."
+    },
+    {
+      "tag": "idle",
+      "creator": "AdamCYounis",
+      "title": "Simple Character Idle Animation",
+      "url": "https://www.youtube.com/watch?v=vs-ierVdE7I",
+      "cues": [
+        {
+          "seconds": 296,
+          "focus": "Core poses"
+        },
+        {
+          "seconds": 390,
+          "focus": "Chest movement"
+        },
+        {
+          "seconds": 612,
+          "focus": "Arm follow-through"
+        },
+        {
+          "seconds": 722,
+          "focus": "Hair follow-through"
+        },
+        {
+          "seconds": 848,
+          "focus": "Shading"
+        }
+      ],
+      "check": "Which clusters can breathe while the soles stay still?"
+    },
+    {
+      "tag": "jump",
+      "creator": "Plainly Simple",
+      "title": "Jump Animation: The Complete Beginner's Guide",
+      "url": "https://www.youtube.com/watch?v=n29cFugfM_c",
+      "cues": [
+        {
+          "seconds": 10,
+          "focus": "Key poses"
+        },
+        {
+          "seconds": 148,
+          "focus": "Easing"
+        },
+        {
+          "seconds": 278,
+          "focus": "Anticipation"
+        }
+      ],
+      "check": "Read takeoff and landing from pose changes with the trajectory hidden."
+    },
+    {
+      "tag": "timing",
+      "creator": "Alan Becker",
+      "title": "12 Principles of Animation",
+      "url": "https://www.youtube.com/watch?v=uDqjIdI4bF4",
+      "cues": [
+        {
+          "seconds": 127,
+          "focus": "Anticipation"
+        },
+        {
+          "seconds": 393,
+          "focus": "Pose to pose"
+        },
+        {
+          "seconds": 554,
+          "focus": "Overlap"
+        },
+        {
+          "seconds": 677,
+          "focus": "Easing"
+        },
+        {
+          "seconds": 777,
+          "focus": "Arcs"
+        },
+        {
+          "seconds": 878,
+          "focus": "Secondary action"
+        },
+        {
+          "seconds": 971,
+          "focus": "Timing"
+        }
+      ],
+      "check": "Which mass leads? Which settles last?"
+    },
+    {
+      "tag": "ik",
+      "creator": "Studioz",
+      "title": "Mastering Foot Placement: Inverse Kinematics Made Easy",
+      "url": "https://www.youtube.com/watch?v=ZLxXAUiZ_TA",
+      "cues": [],
+      "check": "Study stance targets conceptually. Translate the Unity example into independent Rust math."
+    }
+  ],
+  "local_reference": {
+    "creator": "Pixel Frog",
+    "title": "Pixel Adventure",
+    "url": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+    "license": "CC0",
+    "status": "not bundled",
+    "check": "Inspect available PNG strips. Preserve metadata. Mark playback timing unknown where absent."
+  }
+}

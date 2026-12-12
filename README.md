@@ -2,13 +2,54 @@
 
 An open-source Rust editor and agent skill for cinematic pixel art. Paint layered shots, move a light across a face, animate a pinned scarf in the wind, and inspect depth and lighting separately.
 
+## Download v0.4.0
+
+[AI skill](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.4.0/celforge-cinematics.zip) · [Linux studio](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.4.0/Cinematics-Studio-linux-x86_64.tar.gz) · [Linux headless](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.4.0/Cinematics-Headless-linux-x86_64.tar.gz) · [Source](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.4.0/Cinematics-source.zip) · [Checksums](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.4.0/SHA256SUMS.txt)
+
+Extract the skill ZIP into your project's `.agents/skills/` directory. Put the matching `celforge` binary on PATH. The [lighting guide](.agents/skills/celforge-cinematics/references/lighting.md#character-shadows) covers moving shadows and includes a [runnable contact study](.agents/skills/celforge-cinematics/references/shadow.jsonl).
+
+## After Hours
+
+[![Two people meet in the rain](examples/after-hours.png)](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.4.0/After-Hours.mp4)
+
+[Watch the film](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.4.0/After-Hours.mp4) · [Project with audio](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.4.0/After-Hours-project.zip) · [Editable shot](examples/After-Hours.cinez)
+
+Open the shot with `cel-editor examples/After-Hours.cinez`. The MP4 includes the stereo mix. To regenerate from source after building, run `python3 examples/after_rain.py take export` in the repository root with a fresh output directory. For audio and MP4, install NumPy, SciPy and FFmpeg and run `python3 examples/after_rain_mix.py take`.
+
+## Motion rehearsal and connected meshes
+
+[Download the editable motion examples and comparison videos](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.4.0/Cinematics-motion-examples.zip)
+
+[Open the motion guide](.agents/skills/celforge-cinematics/references/gait.md) · [See the measured comparison](MOTION.md)
+
+[Watch the side-by-side walk](examples/gait-art/compare-1.apng) · [Slow replay](examples/gait-art/compare-3.apng) · [Editable connected mesh](examples/gait-art/boardwalk.cine)
+
+![Station walk from the connected mesh study](examples/gait-art/stage.png)
+
+Build with stable Rust, Python 3 and Pillow. Use a fresh output directory. FFmpeg is optional for the final command.
+
+```sh
+cargo build --locked --release --features editor
+python3 examples/gait.py /tmp/gait-demo
+python3 examples/boardwalk.py /tmp/gait-demo
+python3 examples/gait_video.py /tmp/gait-demo
+```
+
+Open `/tmp/gait-demo/walk.mp4` for the six-pose original on the left and the revised walk on the right. Run `target/release/cel-editor /tmp/gait-demo/boardwalk.cine` to play the connected mesh. Use `walk.cel` for editable indexed pixels. Press Space to toggle playback. Source builds include these changes. Older release downloads predate them.
+
 ![The Last Train at twilight](examples/platform.png)
 
-**The Last Train** · 960×540 · 24 fps · 12 seconds · silent
+**The Last Train — Departure Signal** · 960×540 · 60 fps · 12 seconds · silent
 
-[Watch or download MP4](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.3.0/The-Last-Train.mp4) · [Editable shot](examples/last-train.cine) · [All downloads](https://github.com/Zsoltusa09/CelForge-Cinematics/tree/downloads-v0.3.0)
+[Open the new 12-second cut with three animated portraits](examples/departure.cine) · [Study the facial acting](.agents/skills/celforge-cinematics/references/close-acting.md)
 
-## Download
+The film embeds its close-ups. The underlying [wide take](examples/last-train.cine) keeps every body movement visible. Run `python3 examples/last_train.py` from the repository root to regenerate the projects in the current directory. The generator overwrites same-named files. Edit the portrait expressions in `examples/portraits.py` and regenerate to update the embedded copies.
+
+The [scene generator](examples/last_train.py) builds one connected textured triangle mesh per person, including the five commuters. Each actor has one pose track. The face, neck and collar share a texture, and the sleeve roots share chest vertices. The station master gives one low, measured dispatch signal. Edit the BEATS rows in the generator and regenerate in a fresh directory, or patch the named mesh layer. Use the included build to open this shot. Earlier binaries cannot read the mesh field. The roof glass catches cool sky and warm light above Platform 2. The traveller walks in over the first three seconds, the lamp rises by 7 seconds and the station master extends his arm around 10 seconds. The linked v0.3.0 downloads below show the original edition. See the [asset inventory](examples/last-train.review.json), [visual notes](examples/last-train.ledger.json) and [crop review instructions](.agents/skills/celforge-cinematics/references/review.md) to repeat the inspection with Python 3 and the Rust CLI.
+
+[Original v0.3.0 MP4](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.3.0/The-Last-Train.mp4) · [Editable shot](examples/last-train.cine) · [All downloads](https://github.com/Zsoltusa09/CelForge-Cinematics/tree/downloads-v0.3.0)
+
+## Archived 0.3.0 downloads
 
 | Package | Contents |
 |---|---|
@@ -19,24 +60,26 @@ An open-source Rust editor and agent skill for cinematic pixel art. Paint layere
 | [PNG sequence and passes](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.3.0/Production.zip) | 288 frames, layer diagnostics, character crops and editable shot |
 | [APNG](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.3.0/last-train.apng) | Lossless animation, one play |
 
-This is a **0.3.0 preview**. The first shot demonstrates an illustrated approach to 2.5D lighting and motion. See [measurements and remaining work](RESULTS.md) for limitations.
+These archived files are from the **0.3.0 preview**. The first shot demonstrates an illustrated approach to 2.5D lighting and motion. See [measurements and remaining work](RESULTS.md) for limitations.
 
-## Fresh clone
+## Motion revision
+
+The 60 fps edition includes authored gesture tracks and a [review command](.agents/skills/celforge-cinematics/references/review.md) for consecutive frames, trajectory traces and slow playback. Its [catalog](refs/README.md) includes 54 live-action studies, including 24 consecutive-frame excerpts. Use the paired Rust build for wall-clock rain and ripples. Run the following build and render steps inside the extracted source tree. The GitHub archive links above and below point to the earlier 24 fps release.
+
+## Build locally
 
 Install stable Rust. On Debian or Ubuntu, install pkg-config and libx11-dev for the optional editor. Headless rendering needs no display, cloud model, credentials or subscription.
 
 ```sh
-git clone https://github.com/Zsoltusa09/CelForge-Cinematics.git
-cd CelForge-Cinematics
 cargo build --locked --release --features editor
 export PATH="$PWD/target/release:$PATH"
 celforge <<'JSON'
-{"cinema":true,"open":"examples/last-train.cine"}
-{"tool":"view","cinema":true,"frame":220,"path":"platform.png"}
+{"cinema":true,"open":"examples/departure.cine"}
+{"tool":"view","cinema":true,"frame":472,"path":"platform.png"}
 {"tool":"export","cinema":true,"path":"train.apng","sequence":true}
 JSON
 xdg-open platform.png
-cel-editor examples/last-train.cine
+cel-editor examples/departure.cine
 ```
 
 Press Space to play. Left and Right scrub. Tab cycles render passes. L selects a light, Up and Down adjust intensity, A and D change wind, J and K move the camera. Z and Y undo and redo. S saves to the opened file. Escape closes. On slower hosts the clock skips preview frames. Export renders every frame.
@@ -46,7 +89,7 @@ For CLI only, omit `--features editor`. For downloaded binaries work inside the 
 Convert your PNG sequence to a preview with FFmpeg.
 
 ```sh
-ffmpeg -framerate 24 -i train.frames/%05d.png -c:v libx264 -preset fast -crf 13 -pix_fmt yuv420p -movflags +faststart train.mp4
+ffmpeg -framerate 60 -i train.frames/%05d.png -c:v libx264 -preset fast -crf 13 -pix_fmt yuv420p -movflags +faststart train.mp4
 ```
 
 ## Codex and other agents

@@ -9,17 +9,18 @@ with tempfile.TemporaryDirectory() as d:
   def call(name,**q):return c.call(name,dict(cinema=True,**q))
   call('edit',open=str(ROOT/'examples/last-train.cine'))
   info,_=call('inspect')
-  assert info['frames']==288 and not info['warnings'],info['warnings']
-  _,a=call('view',frame=220)
+  assert len(info['meshes'])==8
+  assert info['frames']==720 and not info['warnings'],info['warnings']
+  _,a=call('view',frame=472)
   assert a.tobytes()==Image.open(ROOT/'examples/platform.png').tobytes()
-  for mode in ['albedo','normal','light','physics','depth','beauty']:
-   _,crop=call('view',frame=220,rect=[250,225,222,155],**{'pass':mode})
+  for mode in ['mesh','albedo','normal','light','physics','depth','beauty']:
+   _,crop=call('view',frame=472,rect=[250,225,222,155],**{'pass':mode})
    assert crop.size==(222,155)
    if mode=='beauty':assert crop.tobytes()==a.crop((250,225,472,380)).tobytes()
-  call('edit',base=0,patch=dict(wind=[]))
-  assert call('view',frame=220)[1].tobytes()!=a.tobytes()
+  call('edit',base=0,patch=dict(lights=[]))
+  assert call('view',frame=472)[1].tobytes()!=a.tobytes()
   call('edit',base=1,history='undo')
-  assert call('view',frame=220)[1].tobytes()==a.tobytes()
+  assert call('view',frame=472)[1].tobytes()==a.tobytes()
   call('edit',base=2,history='redo')
   call('edit',save=str(d/f'{mcp}.cine'))
   c.close()

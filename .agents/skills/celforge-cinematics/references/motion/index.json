@@ -1,0 +1,57 @@
+{
+  "creator": "Pixel Frog",
+  "title": "Pixel Adventure",
+  "url": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+  "license": "CC0-1.0",
+  "evidence": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+  "archive": "pixel-adventure-1.zip",
+  "duration_source": "Publisher specifies 20 FPS or 50 ms for all animations",
+  "ms": 50,
+  "cell": [
+    32,
+    32
+  ],
+  "entries": [
+    {
+      "path": "Run.png",
+      "member": "Free/Main Characters/Mask Dude/Run (32x32).png",
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "layout": "horizontal, left to right",
+      "sha256": "c17add49705fa9a8b175d8270d0f2a8b1405393b34af890c371ebcd50a4ed8a8",
+      "observed": "The broad mask stays together as the legs split under it in cells 2\u20133. The next low pose brings the feet under the mask."
+    },
+    {
+      "path": "Idle.png",
+      "member": "Free/Main Characters/Mask Dude/Idle (32x32).png",
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "layout": "horizontal, left to right",
+      "sha256": "ded44a6ee1985f19201f87e11b373ac23db0541f27d7dfe8a2014848cb6ae66a",
+      "observed": "The bright crest and mask dip together. Feet change shape slightly, so use the upper mass only for the grounded study."
+    }
+  ]
+}

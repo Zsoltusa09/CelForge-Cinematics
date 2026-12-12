@@ -1,0 +1,163 @@
+{
+  "traveller": {
+    "actor": true,
+    "rect": [
+      0,
+      202,
+      350,
+      306
+    ],
+    "frames": [
+      12,
+      75,
+      145,
+      321
+    ],
+    "focus": "Foot placement, knee clearance, handle contact and loaded arm during arrival"
+  },
+  "lantern": {
+    "actor": true,
+    "rect": [
+      310,
+      219,
+      232,
+      303
+    ],
+    "frames": [
+      255,
+      352,
+      472,
+      580
+    ],
+    "focus": "Fixed profile, lifting elbow, grip, light position and return"
+  },
+  "master": {
+    "actor": true,
+    "rect": [
+      545,
+      160,
+      240,
+      325
+    ],
+    "frames": [
+      30,
+      472,
+      558,
+      613,
+      690
+    ],
+    "focus": "Low departure signal, wrist, neck and balance over planted boots"
+  },
+  "commuters-west": {
+    "rect": [
+      0,
+      225,
+      222,
+      193
+    ],
+    "frames": [
+      90
+    ],
+    "focus": "Canopy curves, umbrella grips, coats, material and latches on luggage"
+  },
+  "commuters-east": {
+    "rect": [
+      452,
+      244,
+      185,
+      158
+    ],
+    "frames": [
+      288
+    ],
+    "focus": "Passenger faces, hat, suitcase, contact with paving"
+  },
+  "coach": {
+    "rect": [
+      756,
+      200,
+      204,
+      217
+    ],
+    "frames": [
+      615
+    ],
+    "focus": "Passenger silhouettes, reflected windows, bench, wheel hardware and last passenger"
+  },
+  "boiler": {
+    "rect": [
+      468,
+      172,
+      217,
+      198
+    ],
+    "frames": [
+      548
+    ],
+    "focus": "Headlamp, brass number, steam and occlusion at platform edge"
+  },
+  "clock": {
+    "rect": [
+      0,
+      0,
+      363,
+      212
+    ],
+    "frames": [
+      415
+    ],
+    "focus": "Numerals, light, clock trim and complete station sign"
+  },
+  "canopy": {
+    "rect": [
+      680,
+      0,
+      280,
+      213
+    ],
+    "frames": [
+      125
+    ],
+    "focus": "Glazing, rivets, lamp, leaves and tower profiles"
+  },
+  "paving": {
+    "rect": [
+      182,
+      411,
+      610,
+      129
+    ],
+    "frames": [
+      338
+    ],
+    "focus": "Wet stone, contact shadows, boot soles, broken reflected light"
+  },
+  "sign": {
+    "rect": [
+      20,
+      65,
+      191,
+      119
+    ],
+    "frames": [
+      0,
+      397,
+      685
+    ],
+    "focus": "Hood, highlights, raised lettering and shaded lower enamel"
+  },
+  "roof": {
+    "rect": [
+      0,
+      0,
+      960,
+      180
+    ],
+    "frames": [
+      0,
+      397,
+      685
+    ],
+    "focus": "Cool skylight, warm reflected lamp pools, recesses behind lattice and upper corners"
+  }
+}

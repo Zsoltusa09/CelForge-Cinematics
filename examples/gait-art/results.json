@@ -1,0 +1,401 @@
+{
+  "walk": {
+    "frames": [
+      [
+        "f1",
+        100,
+        "contact",
+        "N"
+      ],
+      [
+        "f2",
+        100,
+        "down",
+        "N"
+      ],
+      [
+        "f3",
+        100,
+        "pass",
+        "N"
+      ],
+      [
+        "f4",
+        100,
+        "rise",
+        "N"
+      ],
+      [
+        "f5",
+        100,
+        "contact",
+        "F"
+      ],
+      [
+        "f6",
+        100,
+        "down",
+        "F"
+      ],
+      [
+        "f7",
+        100,
+        "pass",
+        "F"
+      ],
+      [
+        "f8",
+        100,
+        "rise",
+        "F"
+      ]
+    ],
+    "raster": 0.0,
+    "solver": 0.0,
+    "speed": 20.0,
+    "warnings": []
+  },
+  "negative_control": {
+    "frames": [
+      [
+        "f1",
+        100,
+        "contact",
+        "N"
+      ],
+      [
+        "f2",
+        100,
+        "down",
+        "N"
+      ],
+      [
+        "f3",
+        100,
+        "pass",
+        "N"
+      ],
+      [
+        "f4",
+        100,
+        "rise",
+        "N"
+      ],
+      [
+        "f5",
+        100,
+        "contact",
+        "F"
+      ],
+      [
+        "f6",
+        100,
+        "down",
+        "F"
+      ],
+      [
+        "f7",
+        100,
+        "pass",
+        "F"
+      ],
+      [
+        "f8",
+        100,
+        "rise",
+        "F"
+      ]
+    ],
+    "raster": 6.0,
+    "solver": 6.0,
+    "speed": 40.0,
+    "warnings": [
+      [
+        "f2",
+        "slide",
+        "sole"
+      ],
+      [
+        "f3",
+        "slide",
+        "sole"
+      ],
+      [
+        "f4",
+        "slide",
+        "sole"
+      ],
+      [
+        "f6",
+        "slide",
+        "far_sole"
+      ],
+      [
+        "f7",
+        "slide",
+        "far_sole"
+      ],
+      [
+        "f8",
+        "slide",
+        "far_sole"
+      ]
+    ]
+  },
+  "matched": {
+    "frames": [
+      [
+        "f1",
+        75,
+        "contact",
+        "N"
+      ],
+      [
+        "f2",
+        70,
+        "down",
+        "N"
+      ],
+      [
+        "f3",
+        75,
+        "pass",
+        "N"
+      ],
+      [
+        "f4",
+        70,
+        "rise",
+        "N"
+      ],
+      [
+        "f5",
+        75,
+        "contact",
+        "F"
+      ],
+      [
+        "f6",
+        70,
+        "down",
+        "F"
+      ],
+      [
+        "f7",
+        75,
+        "pass",
+        "F"
+      ],
+      [
+        "f8",
+        70,
+        "rise",
+        "F"
+      ]
+    ],
+    "raster": 0.6724137931034484,
+    "solver": 0.0,
+    "speed": 31.03448275862069,
+    "warnings": []
+  },
+  "run": {
+    "frames": [
+      [
+        "f1",
+        80,
+        "land",
+        "N"
+      ],
+      [
+        "f2",
+        80,
+        "compress",
+        "N"
+      ],
+      [
+        "f3",
+        80,
+        "push",
+        "N"
+      ],
+      [
+        "f4",
+        80,
+        "flight",
+        ""
+      ],
+      [
+        "f5",
+        80,
+        "land",
+        "F"
+      ],
+      [
+        "f6",
+        80,
+        "compress",
+        "F"
+      ],
+      [
+        "f7",
+        80,
+        "push",
+        "F"
+      ],
+      [
+        "f8",
+        80,
+        "flight",
+        ""
+      ]
+    ],
+    "raster": 0.0,
+    "solver": 0.0,
+    "speed": 50.0,
+    "warnings": []
+  },
+  "idle": {
+    "frames": [
+      [
+        "f1",
+        600,
+        "rest",
+        "NF"
+      ],
+      [
+        "f2",
+        160,
+        "inhale",
+        "NF"
+      ],
+      [
+        "f3",
+        220,
+        "peak",
+        "NF"
+      ],
+      [
+        "f4",
+        250,
+        "release",
+        "NF"
+      ]
+    ],
+    "raster": 0.0,
+    "solver": 0.0,
+    "speed": 0.0,
+    "warnings": []
+  },
+  "jump": {
+    "frames": [
+      [
+        "f1",
+        160,
+        "anticipate",
+        "NF"
+      ],
+      [
+        "f2",
+        70,
+        "extend",
+        "NF"
+      ],
+      [
+        "f3",
+        100,
+        "ascend",
+        ""
+      ],
+      [
+        "f4",
+        120,
+        "apex",
+        ""
+      ],
+      [
+        "f5",
+        100,
+        "descend",
+        ""
+      ],
+      [
+        "f6",
+        55,
+        "contact",
+        "NF"
+      ],
+      [
+        "f7",
+        115,
+        "compress",
+        "NF"
+      ],
+      [
+        "f8",
+        260,
+        "recover",
+        "NF"
+      ]
+    ],
+    "raster": 0.0,
+    "solver": 0.0,
+    "speed": 0.0,
+    "warnings": []
+  },
+  "scout": {
+    "frames": [
+      [
+        "f1",
+        100,
+        "contact",
+        "N"
+      ],
+      [
+        "f2",
+        100,
+        "down",
+        "N"
+      ],
+      [
+        "f3",
+        100,
+        "pass",
+        "N"
+      ],
+      [
+        "f4",
+        100,
+        "rise",
+        "N"
+      ],
+      [
+        "f5",
+        100,
+        "contact",
+        "F"
+      ],
+      [
+        "f6",
+        100,
+        "down",
+        "F"
+      ],
+      [
+        "f7",
+        100,
+        "pass",
+        "F"
+      ],
+      [
+        "f8",
+        100,
+        "rise",
+        "F"
+      ]
+    ],
+    "raster": 0.0,
+    "solver": 0.0,
+    "speed": 20.0,
+    "warnings": []
+  }
+}

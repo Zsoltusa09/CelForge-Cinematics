@@ -33,4 +33,4 @@ for i,(member,action,note) in enumerate([
  for j,im in enumerate(ImageSequence.Iterator(gif)):
   timing.append(im.info.get('duration'));a=im.convert('RGB');a.thumbnail((128,100));thumb.paste(a,(j%8*128,j//8*100))
  record('motion-'+str(i+1),name,'Eadweard Muybridge','https://commons.wikimedia.org/wiki/File:'+name,url,raw,thumb,'animal '+action+' side daylight anatomy',note,timing)
-(root/'manifest.json').write_text(json.dumps(entries,indent=2,ensure_ascii=False)+'\n')
+(root/'manifest.json').write_text(json.dumps(entries+[e for e in json.loads((root/'manifest.json').read_text()) if e['id'].startswith(('gesture-','study-'))],indent=2,ensure_ascii=False)+'\n')

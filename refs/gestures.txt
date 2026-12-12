@@ -1,0 +1,30 @@
+1|read|front|The book hides most of the mouth. The small eye shift above its edge carries attention while both hands hold.
+2|handle|front|The elbows stay wide around the object. One hand drops away first, breaking the symmetry.
+3|sweep|wide|As the passer clears the pile the worker steps across the broom and angles the shaft with both hands.
+4|turn|back|The coat opens on the left as he turns away from the poster. One foot leaves before the shoulders fully square up.
+5|pocket|front|One elbow flares away from the ribs to reach a pocket. The opposite forearm stays gathered against his waist.
+6|sweep|wide|The shaft changes diagonal across the pile. The torso leans in after the hands advance.
+7|bend|front|The reach begins with a step outward. His hips drop and the cap dips in front of his knees before the hand reaches the paper.
+8|reach|profile|The elbow pushes behind the coat seam as the hand slides inward under the lapel.
+9|turn|wide|After the approach the shoulders turn toward the curtain. The trailing coat broadens before the body disappears.
+10|react|pair|The cap turns before the shoulders follow. The reader raises the paper with both elbows tucked.
+11|handoff|pair|Watch the pale shared shape between their hands. The receiver pulls it to her own side as the other arm drops.
+13|release|front|The hands separate above the lap and settle out of sight. The chin stays up through the release.
+14|kneel|pair|Across the cut both figures lower toward the same pile at different heights. Compare their bent silhouettes, not their timing across the edit.
+16|search|wide|The bent figure moves the hands through the pile below the knees. The standing observer holds an almost vertical spine.
+17|walk|wide|The two walkers leave the entrance with different step widths. Their shoulders separate before their feet clear the doorway.
+18|turn|pair|The visitor pivots at the stairs with the hat hanging low. His near elbow catches up as he faces the other person.
+19|approach|back|The outside leg reaches toward the door. The jacket hem shifts sideways as the stance narrows.
+20|retrieve|profile|A broad elbow moves behind the hip before both hands converge. The gaze settles down on the object.
+21|glance|pair|The seated woman turns her head toward her neighbor while her hands stay in her lap.
+22|read|pair|The paper stays near the chest while the other actor angles his chin toward it. Keep the two sight lines distinct.
+23|look|pair|The woman lowers her eyes as the man looks away. Their upper arms stay close to the seat back.
+24|inspect|pair|He brings a small object up over his lap. Her head turns after his hands have started moving.
+25|gather|group|The outer figures lean toward the center at different heights. Preserve the opening above the central shoulder.
+30|expression|close|The eyelids descend before the chin lowers. The hair silhouette barely changes in the first part of the reaction.
+31|hold|profile|Her chin stays angled toward the bundle. Compare the small facial shift against the nearly fixed shoulder.
+32|balance|wide|The rear walker bends low behind the leader and straightens as the front walker slows. Their arm swings change independently.
+33|land|wide|The figure drops from the car and widens his stance on contact. The arms briefly open away from the trunk.
+34|push|back|The wide arm span narrows toward the sliding door. One foot steps across as the shoulders rotate.
+35|run|wide|The runner opens his stride under the tank and gathers it again as he passes a post. The arms oppose the legs.
+36|handle|front|Both hands rise close to the sternum as he turns sideways. The shoulder briefly hides the nearer wrist.

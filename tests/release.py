@@ -9,7 +9,7 @@ with tempfile.TemporaryDirectory() as d:
   assert all('draw-pixel-art' not in p for p in archive.namelist())
   archive.extractall(d)
  ref=d/'celforge-cinematics/references'
- assert len(json.loads((ref/'refs/manifest.json').read_text()))==39
+ assert len(json.loads((ref/'refs/manifest.json').read_text()))==93
  for kind in ['Headless','Studio']:
   work=d/kind
   with tarfile.open(out/f'Cinematics-{kind}-linux-x86_64.tar.gz') as archive:archive.extractall(work,filter='data')

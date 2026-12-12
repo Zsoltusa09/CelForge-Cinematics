@@ -1,0 +1,6 @@
+{"tool":"inspect","motion_ref":"walk"}
+{"create":{"id":"runner","w":32,"h":32,"palette":[[0,0,0,0],[32,37,56,255],[53,71,90,255],[56,97,94,255],[70,155,133,255],[129,197,161,255],[174,97,75,255],[239,170,121,255],[255,225,160,255],[129,72,56,255],[232,157,55,255],[255,203,79,255],[255,242,163,255]]}}
+{"doc":"runner","base":0,"compact":true,"ops":[["biped","walk",{}],["bake_motion"]],"observe":{"mode":"silhouette","path":"support.png"}}
+{"tool":"inspect","motion":"check"}
+{"save":"runner.cel"}
+{"tool":"export","prefix":"runner","floor":"ground.apng","period":8}

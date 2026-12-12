@@ -1,5 +1,11 @@
 # Preview results
 
+Timing and size measurements refer to the original v0.3.0 build. The edited Departure film and its uninterrupted wide take each passed 720/720 PNG comparisons at 960×540 with 720 distinct frames. The three portrait inserts occupy frames 154–243, 244–339 and 438–515 inclusive. Boundary checks compare the compiled film with integer enlargements of the source inserts. The MP4 runs 12 seconds. The catalog now has 93 entries including 54 human excerpts from one film and four animal studies. The following table records the earlier build.
+
+Internal review used 26 wide-shot crops, sampled gesture strips, a portrait blink strip and a twelve-frame cut sheet. The current detector flagged no isolated flashes or landmark warnings. Its return-to-baseline rule changed, so counts are not comparable to earlier reviews. Small edge shifts remain. Grip and foot tracks are authored approximations. The wrist deformation, distant acting and live-action likeness still need independent visual judgment. No real-time viewing panel was available.
+
+## Original 0.3.0
+
 Linux x86_64, AMD EPYC 9V74, stable Rust 1.100.1. The repository includes raw engine timing samples. A warm view includes JSON, simulation from the start, rendering a 960×540 frame, PNG encoding and local output. This is a local engineering measurement. It does not measure model speed or art quality.
 
 | Check | Goal | Observed |
@@ -23,7 +29,7 @@ After building the release from the README, use Python 3 and install bench/requi
 
 ```sh
 cargo test --locked --features editor
-for t in cinema protocol sessions studio production png_chunks; do python3 tests/$t.py || exit 1; done
+for t in cinema motion review protocol sessions studio production png_chunks; do python3 tests/$t.py || exit 1; done
 python3 tests/film.py train.apng
 python3 bench/render.py
 ./target/release/cel-editor examples/last-train.cine --smoke

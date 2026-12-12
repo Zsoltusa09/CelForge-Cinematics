@@ -137,8 +137,22 @@ pub fn floor(s: &State, path: &Path, stride: i32) -> Result<()> {
     floor_timed(s, path, stride, None)
 }
 pub fn floor_timed(s: &State, path: &Path, stride: i32, speed: Option<i32>) -> Result<()> {
+    ground(s, path, stride, speed.map(f64::from), 9, false)
+}
+pub fn ground(
+    s: &State,
+    path: &Path,
+    stride: i32,
+    speed: Option<f64>,
+    period: i32,
+    trajectory: bool,
+) -> Result<()> {
+    if !(2..=256).contains(&period) || speed.is_some_and(|x| !x.is_finite() || x.abs() > 8192.) {
+        return err("invalid ground speed or period");
+    }
+    let pad = if trajectory { 12 } else { 0 };
     let file = fs::File::create(path).map_err(|e| e.to_string())?;
-    let (w, h) = (s.w, s.h + 3);
+    let (w, h) = (s.w, s.h + 3 + pad);
     let mut enc = png::Encoder::new(BufWriter::new(file), w as u32, h as u32);
     enc.set_color(png::ColorType::Rgba);
     enc.set_depth(png::BitDepth::Eight);
@@ -161,16 +175,21 @@ pub fn floor_timed(s: &State, path: &Path, stride: i32, speed: Option<i32>) -> R
     for (j, i) in seq.into_iter().enumerate() {
         let f = &s.frames[i];
         let delta = speed.map_or(j as i32 * stride, |v| {
-            ((elapsed * v as i64) as f64 / 1000.).round() as i32
+            (elapsed as f64 * v / 1000.).round() as i32
         });
+        let lift = if trajectory {
+            s.preview_lift(elapsed as u32)
+        } else {
+            0
+        };
         elapsed += f.ms as i64;
         let rgba = s.render(&f.id);
         let mut data = vec![0; w * h * 4];
         for y in 0..h {
             for x in 0..w {
                 let k = (y * w + x) * 4;
-                let bg = if y >= bottom {
-                    if (x as i32 + delta).rem_euclid(9) < 2 {
+                let bg = if y >= bottom + pad {
+                    if (x as i32 + delta).rem_euclid(period) < 2 {
                         [92u8, 100, 92]
                     } else {
                         [121, 133, 116]
@@ -178,10 +197,11 @@ pub fn floor_timed(s: &State, path: &Path, stride: i32, speed: Option<i32>) -> R
                 } else {
                     [191, 201, 187]
                 };
-                let a = rgba.get(k + 3).copied().unwrap_or(0) as u32;
+                let src = k.wrapping_sub((pad - lift) * w * 4);
+                let a = rgba.get(src.wrapping_add(3)).copied().unwrap_or(0) as u32;
                 for c in 0..3 {
                     data[k + c] = ((bg[c] as u32 * (255 - a)
-                        + rgba.get(k + c).copied().unwrap_or(0) as u32 * a
+                        + rgba.get(src.wrapping_add(c)).copied().unwrap_or(0) as u32 * a
                         + 127)
                         / 255) as u8
                 }

@@ -1,0 +1,26 @@
+{
+  "arrival": {
+    "hash": "1e1e2d2886fcbe71df0d9b021ff83f5706498eaa3c8184cb44123e22749aec07",
+    "anatomy": "The knee bends under the coat while the free arm swings.",
+    "performance": "Step length shortens into the rest.",
+    "physics": "The valise follows the loaded hand.",
+    "finish": "The portrait retains the beard and strap.",
+    "verified": true
+  },
+  "lamp": {
+    "hash": "71699ca408eea2cc602b5f753b7ad572845e95bb60808965b3ae78fe01cc9177",
+    "anatomy": "The sleeve cap opens as the elbow rises.",
+    "performance": "The wrist moves clear of the skirt then settles high.",
+    "physics": "The handle and knuckles remain together in the reviewed poses.",
+    "finish": "A small angular edge remains at the shoulder.",
+    "verified": true
+  },
+  "signal": {
+    "hash": "06ef5877bf8a2fb4a5fd558d5e1699c255bb1de8e6d96d4d9082088266a8face",
+    "anatomy": "Elbow extends before the wrist reaches its final position.",
+    "performance": "The master waits for the light. The hand opens through the horizontal signal.",
+    "physics": "The weight shift stays inside the stance.",
+    "finish": "Cuff details step at native resolution.",
+    "verified": true
+  }
+}

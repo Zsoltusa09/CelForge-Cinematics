@@ -1,0 +1,184 @@
+{
+  "traveller-00012.png": {
+    "sha256": "3007ee4f436087d52f53e334059dbbe4c35dd9afff4cf3e21f08e20d8ba6c447",
+    "focus": "Foot placement, knee clearance, handle contact and loaded arm during arrival",
+    "observation": "The low grip overlaps the handle and the knee begins to clear the coat.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "traveller-00075.png": {
+    "sha256": "8d6449cd35c888157516d140c21a5d24c27fcdb68750a1a17f5fa1d9f5ae1a12",
+    "focus": "Foot placement, knee clearance, handle contact and loaded arm during arrival",
+    "observation": "The loaded wrist stays under the bent elbow at passing.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "traveller-00145.png": {
+    "sha256": "f566cd7ad05580f2013e231ae96cf649a93b4b62e8211d854d851d9afd5599f1",
+    "focus": "Foot placement, knee clearance, handle contact and loaded arm during arrival",
+    "observation": "The rear foot closes on the shorter step.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "traveller-00321.png": {
+    "sha256": "06dfc41d3a1736e3d848077b341753ddaa1fd0539b1062a587aaca93e2d380c5",
+    "focus": "Foot placement, knee clearance, handle contact and loaded arm during arrival",
+    "observation": "The new beard meets the shirt and lapel in the rest pose.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "lantern-00255.png": {
+    "sha256": "1dc87d6c2106873da202c6ee4525f86705a9b7dafd48315e62a8dd749cf2caa1",
+    "focus": "Fixed profile, lifting elbow, grip, light position and return",
+    "observation": "The light hangs below the waist before the cue.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "lantern-00352.png": {
+    "sha256": "a475347ec0c9bed7c55f661f7ceabe88539145ac3322ea0491b280cabd58bed1",
+    "focus": "Fixed profile, lifting elbow, grip, light position and return",
+    "observation": "The arm starts loading the handle while the lamp stays low.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "lantern-00472.png": {
+    "sha256": "446ae471c291b0d848df25c714bc0a421dfdd5c78b0dde922397e5ba2c9f6529",
+    "focus": "Fixed profile, lifting elbow, grip, light position and return",
+    "observation": "The raised lamp clears the elbow, and a short section of handle sits under the grip.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "lantern-00580.png": {
+    "sha256": "a39c00fbc05fdcfeae55ac47ed230cf232a0f1cc4479ba3ce5dd03b96859a7bc",
+    "focus": "Fixed profile, lifting elbow, grip, light position and return",
+    "observation": "The housing passes the skirt as the light returns.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "master-00030.png": {
+    "sha256": "a67634e94ed37a8523ce64fad8753124b6b4ddc48414abe9314ee6228f3c74e5",
+    "focus": "Low departure signal, wrist, neck and balance over planted boots",
+    "observation": "The left hand hangs just beyond the coat.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "master-00472.png": {
+    "sha256": "c8871b12f6bfc99ce97b251484e6b10178abbf97990d1b28a06580a2078ac766",
+    "focus": "Low departure signal, wrist, neck and balance over planted boots",
+    "observation": "The master holds his left profile above the double-breasted tunic.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "master-00558.png": {
+    "sha256": "998e83cf7d35d0af6d391d3b2af0233b3fd40ed12bf97c2ab1aaf3b324811598",
+    "focus": "Low departure signal, wrist, neck and balance over planted boots",
+    "observation": "The elbow leads the straightening hand toward the engine.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "master-00613.png": {
+    "sha256": "f7852a0cef5cbaddfaccc50817b83d3b7bf66b1b81ceb211ce673481b7831dfa",
+    "focus": "Low departure signal, wrist, neck and balance over planted boots",
+    "observation": "The cuff clears the shoulder line and the opposite hand hangs beside the coat.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "master-00690.png": {
+    "sha256": "6eee849311b840685e8407c01b0b01bb027b85363873b46c1a2344cfda67ab80",
+    "focus": "Low departure signal, wrist, neck and balance over planted boots",
+    "observation": "The extended arm returns toward the hip.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "commuters-west-00090.png": {
+    "sha256": "664f2d8c710a0fed550435fd3a3eba79c168b5a696585a157f5220b0ea444c86",
+    "focus": "Canopy curves, umbrella grips, coats, material and latches on luggage",
+    "observation": "The passing traveller overlaps the bench. The umbrella is visible to the left.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "commuters-east-00288.png": {
+    "sha256": "49da75d2e9be9efeb85256e9cef39b0a2bc22fd7181b128b141956df0fee42b6",
+    "focus": "Passenger faces, hat, suitcase, contact with paving",
+    "observation": "A pair of profiles remain under the umbrella. Their faces are simplified.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "coach-00615.png": {
+    "sha256": "0633267b17ed0e489e96501be9351df8af57081c9cc14157735ef75d811dd288",
+    "focus": "Passenger silhouettes, reflected windows, bench, wheel hardware and last passenger",
+    "observation": "The bright windows carry dark silhouettes behind the post.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "boiler-00548.png": {
+    "sha256": "adc5553fd6dd5758bd5301a27485c738547d23dfd62d125c16a9c1c62845ca98",
+    "focus": "Headlamp, brass number, steam and occlusion at platform edge",
+    "observation": "The forearm stays below the number plate beside the headlight.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "clock-00415.png": {
+    "sha256": "b568c3b6d7db765f9d16e705a7dd042d3409b5e66403c1dcde6edb3ab0b50366",
+    "focus": "Numerals, light, clock trim and complete station sign",
+    "observation": "The platform sign remains clear to the left of the dial.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "canopy-00125.png": {
+    "sha256": "50783e9d098d3d126a5b4d98af7ef791e1af7f76019e9059a22051824f94ac7e",
+    "focus": "Glazing, rivets, lamp, leaves and tower profiles",
+    "observation": "Dark leaves hang across the truss while the light clears the tower.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "paving-00338.png": {
+    "sha256": "f9bfddd92e2eb1eca7ad05709c62f302913f95b0bf04900a05612f1f3a01cba9",
+    "focus": "Wet stone, contact shadows, boot soles, broken reflected light",
+    "observation": "Shoes meet the paving and the bottom of the low lantern is visible between the figures.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "sign-00000.png": {
+    "sha256": "b4b4fafaaab7e40548ec259a8687e5ad9388389620182ca10518d92ba46b5d42",
+    "focus": "Hood, highlights, raised lettering and shaded lower enamel",
+    "observation": "The amber hood separates from the dark suspension rods.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "sign-00397.png": {
+    "sha256": "91bbaf4319af9e1e45de488b4be432c8d43de05da73ab224685becf99bb375fb",
+    "focus": "Hood, highlights, raised lettering and shaded lower enamel",
+    "observation": "The pale letters stay clear of the foliage at the right edge.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "sign-00685.png": {
+    "sha256": "100678cfe2c40bb60ffc5ca02062e83518355315eb32e1d2fe39031487cb17df",
+    "focus": "Hood, highlights, raised lettering and shaded lower enamel",
+    "observation": "The lower copper rule remains visible against the dark truss.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "roof-00000.png": {
+    "sha256": "72502528a3acc2465c367e7b35be86fe40aafe7152a66b70dd095b9df7b320f0",
+    "focus": "Cool skylight, warm reflected lamp pools, recesses behind lattice and upper corners",
+    "observation": "Cool glazing breaks into a warm reflection over the sign.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "roof-00397.png": {
+    "sha256": "a5e4841f7873b5d03dbcaaf559b577094ac015e1d03b504171dc5343c9703382",
+    "focus": "Cool skylight, warm reflected lamp pools, recesses behind lattice and upper corners",
+    "observation": "The blue middle panes separate the two warmer pools.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  },
+  "roof-00685.png": {
+    "sha256": "761100047b30f4971b93be5bbf0ebf8ef23e1246c1936ca0eadb653fea3fca7a",
+    "focus": "Cool skylight, warm reflected lamp pools, recesses behind lattice and upper corners",
+    "observation": "The violet sky behind the right beam keeps its diagonal visible through steam.",
+    "decision": "Keep for this wide shot.",
+    "verified": true
+  }
+}
