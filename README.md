@@ -2,11 +2,25 @@
 
 An open-source Rust editor and agent skill for cinematic pixel art. Paint layered shots, move a light across a face, animate a pinned scarf in the wind, and inspect depth and lighting separately.
 
-## Download v0.4.0
+## Studio Edition 1
 
-[AI skill](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.4.0/celforge-cinematics.zip) · [Linux studio](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.4.0/Cinematics-Studio-linux-x86_64.tar.gz) · [Linux headless](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.4.0/Cinematics-Headless-linux-x86_64.tar.gz) · [Source](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.4.0/Cinematics-source.zip) · [Checksums](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.4.0/SHA256SUMS.txt)
+**[Download the standalone AI skill](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-studio-1/celforge-cinematics.zip)** · [SHA256](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-studio-1/SHA256SUMS.txt) · [Setup and troubleshooting](.agents/skills/celforge-cinematics/references/start.md)
 
-Extract the skill ZIP into your project's `.agents/skills/` directory. Put the matching `celforge` binary on PATH. The [lighting guide](.agents/skills/celforge-cinematics/references/lighting.md#character-shadows) covers moving shadows and includes a [runnable contact study](.agents/skills/celforge-cinematics/references/shadow.jsonl).
+Extract the complete ZIP into your project's `.agents/skills/` directory and start a fresh session with `$celforge-cinematics`. The archive includes the After Hours and railway generators, visual references and the v0.4.0 Linux x86-64 renderer. Python 3 and a compatible glibc environment are required for the bundled workflow. On other platforms set `CELFORGE_BIN` to your native Cinematics CLI.
+
+From your project root, choose a new output directory and try the offline rehearsal.
+
+```sh
+python3 .agents/skills/celforge-cinematics/scripts/studio.py start city rehearsal
+```
+
+Open the wide and close-up PNGs in `rehearsal/reference/`. Edit `rehearsal/shot.py` for your own scene. For the railway example use `start rail railway`. To test the archive from a source checkout run `python3 tests/portable_skill.py /path/to/celforge-cinematics.zip`.
+
+## Engine downloads v0.4.0
+
+[Linux studio](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.4.0/Cinematics-Studio-linux-x86_64.tar.gz) · [Linux headless](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.4.0/Cinematics-Headless-linux-x86_64.tar.gz) · [Source](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.4.0/Cinematics-source.zip) · [Checksums](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.4.0/SHA256SUMS.txt)
+
+The [lighting guide](.agents/skills/celforge-cinematics/references/lighting.md#character-shadows) covers moving shadows and includes a [runnable contact study](.agents/skills/celforge-cinematics/references/shadow.jsonl).
 
 ## After Hours
 
@@ -94,7 +108,7 @@ ffmpeg -framerate 60 -i train.frames/%05d.png -c:v libx264 -preset fast -crf 13 
 
 ## Codex and other agents
 
-The project-local [skill](.agents/skills/celforge-cinematics/SKILL.md) is available in this checkout. For another project extract the AI skill archive into its .agents/skills directory. Keep the enclosing celforge-cinematics folder. Install the Rust executable separately. Start a fresh session and invoke `$celforge-cinematics`. Use a persistent workspace or commit the skill into the project to keep it available in new cloud environments.
+The project-local [skill](.agents/skills/celforge-cinematics/SKILL.md) is available in this checkout. For another project extract the AI skill archive into its .agents/skills directory. Keep the enclosing celforge-cinematics folder. For the standalone helper, the Linux x86-64 executable is included. For direct CLI or MCP use, install the executable on PATH. Start a fresh session and invoke `$celforge-cinematics`. Use a persistent workspace or commit the skill into the project to keep it available in new cloud environments.
 
 For MCP register the absolute executable with the mcp argument. Example for Codex config.toml follows.
 

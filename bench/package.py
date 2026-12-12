@@ -2,6 +2,7 @@
 import argparse
 import gzip
 import hashlib
+import platform
 from pathlib import Path
 import tarfile
 import zipfile
@@ -48,9 +49,22 @@ if __name__=='__main__':
     head=out/'Cinematics-Headless-linux-x86_64.tar.gz'
     agent=out/'celforge-cinematics.zip'
     linux(studio,shared+examples,['celforge','cel-editor'])
-    linux(head,shared,['celforge'])
+    linux(head,shared+[Path("examples")/n for n in ("after_rain.py","last_train.py","portraits.py","after-hours.png","platform.png")],['celforge'])
     mapping={Path('celforge-cinematics')/p.relative_to(SKILL):p for p in skill}
     mapping.update({Path('celforge-cinematics/references')/p:p for p in refs})
+    # Standalone skill installs have neither a checkout nor an engine on PATH.
+    for name in ['after_rain.py','after_rain_mix.py','last_train.py','portraits.py','After-Hours.cinez','last-train.review.json']:
+        mapping[Path('celforge-cinematics/examples')/name]=Path('examples')/name
+    for name in ['platform.png','after-hours.png']:
+        mapping[Path('celforge-cinematics/references/frames')/name]=Path('examples')/name
+    if platform.system()!='Linux' or platform.machine()!='x86_64':
+        raise SystemExit('Build Linux x86-64 distribution archives on Linux x86-64')
+    cli=Path('target/release/celforge')
+    digest=out/'renderer.sha256'
+    digest.write_text(hashlib.sha256((ROOT/cli).read_bytes()).hexdigest()+'\n')
+    mapping[Path('celforge-cinematics/bin/celforge')]=cli
+    mapping[Path('celforge-cinematics/bin/sha256.txt')]=digest
+    mapping[Path('celforge-cinematics/THIRD_PARTY.txt')]=Path('THIRD_PARTY.txt')
     mapping[Path('celforge-cinematics/LICENSE')]=Path('LICENSE')
     mapping[Path('celforge-cinematics/references/CINEMA.md')]=Path('CINEMA.md')
     archive_zip(agent,mapping)
