@@ -6,16 +6,18 @@ An open-source Rust editor and agent skill for cinematic pixel art. Paint layere
 
 **The Last Train** · 960×540 · 24 fps · 12 seconds · silent
 
-[Watch or download MP4](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.3.0/The-Last-Train.mp4) · [Editable shot](examples/last-train.cine) · [All downloads](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/tag/v0.3.0)
+[Watch or download MP4](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.3.0/The-Last-Train.mp4) · [Editable shot](examples/last-train.cine) · [All downloads](https://github.com/Zsoltusa09/CelForge-Cinematics/tree/downloads-v0.3.0)
 
 ## Download
 
 | Package | Contents |
 |---|---|
-| [AI skill](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.3.0/celforge-cinematics.zip) | Instructions, 14 art guides, command examples and offline references |
-| [Linux headless](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.3.0/Cinematics-Headless-linux-x86_64.tar.gz) | Rust CLI, MCP server, skill and catalog |
-| [Linux studio](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.3.0/Cinematics-Studio-linux-x86_64.tar.gz) | Headless tools, native X11 editor and examples |
-| [Source](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.3.0/Cinematics-source.zip) | Rust source, lockfile, examples, tests and benchmark |
+| [AI skill](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.3.0/celforge-cinematics.zip) | Instructions, 14 art guides, command examples and offline references |
+| [Linux headless](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.3.0/Cinematics-Headless-linux-x86_64.tar.gz) | Rust CLI, MCP server, skill and catalog |
+| [Linux studio](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.3.0/Cinematics-Studio-linux-x86_64.tar.gz) | Headless tools, native X11 editor and examples |
+| [Source](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.3.0/Cinematics-source.zip) | Rust source, lockfile, examples, tests and benchmark |
+| [PNG sequence and passes](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.3.0/Production.zip) | 288 frames, layer diagnostics, character crops and editable shot |
+| [APNG](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.3.0/last-train.apng) | Lossless animation, one play |
 
 This is a **0.3.0 preview**. The first shot demonstrates an illustrated approach to 2.5D lighting and motion. See [measurements and remaining work](RESULTS.md) for limitations.
 

@@ -43,3 +43,5 @@ python3 bench/production.py blind --out trials
 # Fill trials/reviews.json keyed by blinded case, arrays of score objects with critical boolean and each dimension in production.json. Use null for inapplicable dimensions.
 python3 bench/production.py grade --out trials
 ```
+
+Large media on the downloads branch uses losslessly recompressed PNG streams. The APNG has the same pixels and timings as the native export. Verify downloads against SHA256SUMS.txt on that branch.
