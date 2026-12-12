@@ -4,21 +4,21 @@ An open-source Rust editor and agent skill for cinematic pixel art. Paint layere
 
 ## Download v0.4.0
 
-[AI skill](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.4.0/celforge-cinematics.zip) · [Linux studio](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.4.0/Cinematics-Studio-linux-x86_64.tar.gz) · [Linux headless](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.4.0/Cinematics-Headless-linux-x86_64.tar.gz) · [Source](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.4.0/Cinematics-source.zip) · [Checksums](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.4.0/SHA256SUMS.txt)
+[AI skill](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.4.0/celforge-cinematics.zip) · [Linux studio](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.4.0/Cinematics-Studio-linux-x86_64.tar.gz) · [Linux headless](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.4.0/Cinematics-Headless-linux-x86_64.tar.gz) · [Source](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.4.0/Cinematics-source.zip) · [Checksums](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.4.0/SHA256SUMS.txt)
 
 Extract the skill ZIP into your project's `.agents/skills/` directory. Put the matching `celforge` binary on PATH. The [lighting guide](.agents/skills/celforge-cinematics/references/lighting.md#character-shadows) covers moving shadows and includes a [runnable contact study](.agents/skills/celforge-cinematics/references/shadow.jsonl).
 
 ## After Hours
 
-[![Two people meet in the rain](examples/after-hours.png)](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.4.0/After-Hours.mp4)
+[![Two people meet in the rain](examples/after-hours.png)](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.4.0/After-Hours.mp4)
 
-[Watch the film](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.4.0/After-Hours.mp4) · [Project with audio](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.4.0/After-Hours-project.zip) · [Editable shot](examples/After-Hours.cinez)
+[Watch the film](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.4.0/After-Hours.mp4) · [Project with audio](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.4.0/After-Hours-project.zip) · [Editable shot](examples/After-Hours.cinez)
 
 Open the shot with `cel-editor examples/After-Hours.cinez`. The MP4 includes the stereo mix. To regenerate from source after building, run `python3 examples/after_rain.py take export` in the repository root with a fresh output directory. For audio and MP4, install NumPy, SciPy and FFmpeg and run `python3 examples/after_rain_mix.py take`.
 
 ## Motion rehearsal and connected meshes
 
-[Download the editable motion examples and comparison videos](https://github.com/Zsoltusa09/CelForge-Cinematics/releases/download/v0.4.0/Cinematics-motion-examples.zip)
+[Download the editable motion examples and comparison videos](https://raw.githubusercontent.com/Zsoltusa09/CelForge-Cinematics/downloads-v0.4.0/Cinematics-motion-examples.zip)
 
 [Open the motion guide](.agents/skills/celforge-cinematics/references/gait.md) · [See the measured comparison](MOTION.md)
 
